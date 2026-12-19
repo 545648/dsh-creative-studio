@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek Harness Creative Studio V1.4beta",
+    "description": "Enterprise-grade creative console with real model selection and reasoning effort controls; WSA web research and references; Creator mode + full access; in-panel scheduling and autonomous creation without leaving the workbench; reverse questioning, auto-removal of finished sessions, cleanup choice and full changelog.",
+    "detail": "DeepSeek Harness Creative Studio V1.4beta: a polished dark enterprise console with brand header, status pills, capability matrix and an embedded AI console. Uses DSH ModelDirectory to list the workbench session's real models, switches reasoning effort from each model's actual efforts, and remembers the selection. Keeps all V1.3P capabilities including WSA web research, reverse questioning, finished-session auto-removal, changelog viewer, local deployment port, Creator mode + full access."
+  }
+}

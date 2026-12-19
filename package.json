@@ -1,0 +1,61 @@
+{
+  "name": "dsh-creative-studio",
+  "version": "1.4.0-beta",
+  "description": "DeepSeek Harness 智能体自主创作工具组 V1.4beta — 企业级创作控制台；真实模型目录与思考强度自由选择；WSA 联网搜索与参考文献；创造模式 + 完全权限；工作台内直接调度与创作（不跳转新对话）、反向提问、完成后自动移除会话、创作后清理选择、素材库/作品集快捷打开、往期更新日志、本地部署端口（127.0.0.1:17891，支持访问码的局域网共享）。",
+  "license": "MIT",
+  "author": "545648",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/545648/dsh-creative-studio.git"
+  },
+  "homepage": "https://github.com/545648/dsh-creative-studio#readme",
+  "bugs": {
+    "url": "https://github.com/545648/dsh-creative-studio/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "creative-studio",
+    "davinci-resolve",
+    "ai-agent",
+    "animation",
+    "workbench"
+  ],
+  "type": "module",
+  "icon": "icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client",
+    "locale",
+    "tools",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "screenshots.json",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}
