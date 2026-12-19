@@ -4,7 +4,7 @@
 它把 **DaVinci Resolve**（剪辑 / 调色 / Fusion / Fairlight / 渲染）、**剪映专业版**、**Cakewalk Next**、**Blackmagic Proxy Generator Lite**、**RAW Player / Speed Test**、**Remote Monitor**、**Control Panels**、**Fairlight Studio Utility**、**Cakewalk Product Center** 以及 **DeepSeek Harness 自身** 串成一套可协同的工具组。
 
 > **公开仓库**：<https://github.com/545648/dsh-creative-studio>  
-> 插件市场：awesome-dsh-plugin 收录条目（`data/plugins/545648__dsh-creative-studio.yml`）  
+> 插件市场投稿：awesome-dsh-plugin [PR #24770](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24770)（审核中；条目 `data/plugins/545648__dsh-creative-studio.yml`）  
 > 版本徽章：V1.4beta · 发布包：GitHub Releases（`dsh-creative-studio-1.4.0-beta.tgz`）
 
 ![V1.4beta 创作工作台](docs/screenshot-workbench.png)

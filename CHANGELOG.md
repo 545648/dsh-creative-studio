@@ -1,5 +1,12 @@
 # 更新记录 / Changelog
 
+## 公开发布 — 2026-12-20
+
+- **GitHub 公开仓库**：<https://github.com/545648/dsh-creative-studio>（含 `dsh.bundle` 清单、`cordis.patch.yml`、MIT License、图标与截图；topic `dsh-plugin`）。
+- **GitHub Release**：`v1.4.0-beta`，附带 `dsh-creative-studio-v1.4.0-beta.zip`、`dsh-creative-studio-1.4.0-beta.tgz` 与 `SHA256SUMS.txt`。
+- **awesome-dsh-plugin 投稿**：[PR #24770](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24770)，新增 `data/plugins/545648__dsh-creative-studio.yml`（category `ui`，`icon` 与 `tarball` 指向 GitHub）。
+- 说明：awesome-dsh-plugin 要求仓库创建满 1 天；本仓库创建于 2026-12-20 01:21（Asia/Shanghai），满足门槛后可被收录。PR 工作流对首次贡献者需维护者批准后运行（当前 GitHub 显示 `action_required`）。
+
 ## V1.4beta — 2026-12-19
 
 主题：**企业级创作控制台改版 + 真实模型目录自由选择 + 思考强度自由切换**
